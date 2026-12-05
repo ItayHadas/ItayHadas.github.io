@@ -8,10 +8,10 @@
   color-scheme: light;
   // "Magnetic field lines" palette, light: bright yellow glow fading into pale cream,
   // indigo accent, amber / coral flux lines
-  --global-bg-color: #fffbd0;
+  --global-bg-color: #fffde3;
   --global-field-1: rgba(230, 140, 0, 0.24);
   --global-field-2: rgba(214, 72, 92, 0.2);
-  --global-glow: #fff27d;
+  --global-glow: #fff59c;
   --global-glow-size: 100vw 85vh;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #16182a;
@@ -24,7 +24,7 @@
   --global-footer-link-color: #{$white-color};
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(22, 24, 42, 0.12);
-  --global-card-bg-color: #fffef0;
+  --global-card-bg-color: #fffff4;
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($black-color, "red", $space: rgb)},
