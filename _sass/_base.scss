@@ -960,6 +960,14 @@ html.transition *:after {
   transition-delay: 0 !important;
 }
 
+// The page background switches instantly, so the light yellow never cross-fades
+// through the dark theme (and vice versa); text still fades.
+html.transition body,
+html.transition body::before,
+html.transition .navbar {
+  transition: none !important;
+}
+
 // Extra Markdown style (post Customization)
 .post {
   .post-meta {
