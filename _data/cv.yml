@@ -14,10 +14,11 @@
   contents:
     - title: PhD, Computational Psychiatry
       institution: Ben-Gurion University of the Negev, Beer Sheva, Israel
-      year: 2011 - 2017
+      description:
+        - "Thesis: Manipulation of Attention and its Neurobiological Consequences (2017). Advisor: Prof. Abraham Zangen."
     - title: MSc, Translational Psychopharmacology
       institution: Ben-Gurion University of the Negev, Beer Sheva, Israel
-      year: 2007 - 2010
+      description:
+        - "Thesis: Lithium–inositol interaction in behavioral models of depression and mania (2010). Advisors: Prof. Y. Bersudsky, Prof. R.H. Belmaker."
     - title: BSc, Life Sciences
       institution: Ben-Gurion University of the Negev, Beer Sheva, Israel
-      year: 2003 - 2006
