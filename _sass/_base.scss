@@ -745,10 +745,18 @@ footer.sticky-bottom {
           display: inline-block;
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
-          color: var(--global-card-bg-color) !important;
+          color: white !important;
+          white-space: normal;
+          overflow-wrap: break-word;
+          word-break: break-word;
+          line-height: 1.25;
+          padding: 0.35em 0.45em;
+          font-size: 0.72rem;
+          max-width: 100%;
 
           a {
             color: white;
+            display: block;
 
             &:hover {
               text-decoration: none;
@@ -1421,5 +1429,53 @@ figure.cover {
   /* mouse over link */
   a.cover-link:hover {
     color: #23212d !important;
+  }
+}
+
+/* Native GitHub repository cards */
+.repo-card-link {
+  text-decoration: none !important;
+  color: inherit !important;
+  display: block;
+  height: 100%;
+}
+
+.repo-card {
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--global-theme-color);
+  }
+
+  .repo-card-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--global-theme-color);
+    word-break: break-word;
+  }
+
+  .repo-card-desc {
+    font-size: 0.85rem;
+    color: var(--global-text-color);
+    line-height: 1.4;
+  }
+
+  .repo-card-meta {
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+  }
+
+  .repo-lang-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
   }
 }

@@ -11,6 +11,10 @@ $red-color-dark: #b71c1c !default;
 $orange-color: #f29105 !default;
 $blue-color: #0076df !default;
 $blue-color-dark: #00369f !default;
+$ocean-slate-color: #1b4965 !default;
+$ocean-slate-dark: #123449 !default;
+$ocean-sky-color: #5fa8d3 !default;
+$ocean-sky-light: #7ec4eb !default;
 $cyan-color: #2698ba !default;
 $light-cyan-color: color.adjust($cyan-color, $lightness: 25%);
 $green-color: #00ab37 !default;
@@ -34,7 +38,7 @@ $black-color: #000000 !default;
 
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
+$code-bg-color-light: rgba($ocean-slate-color, 0.06);
 $code-bg-color-dark: #2c3237 !default;
 
 // Font awesome location

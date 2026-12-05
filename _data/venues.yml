@@ -2,7 +2,7 @@
   url: https://jamanetwork.com/journals/jamanetworkopen
   color: "#00369f"
 
-"Transl Psychiatry":
+"Transl Psych":
   url: https://www.nature.com/tp/
   color: "#0b6e4f"
 
@@ -10,7 +10,7 @@
   url: https://www.brainstimjrnl.com/
   color: "#1b4965"
 
-"Clin Neurophysiol":
+"Clin Neurophys":
   url: https://www.sciencedirect.com/journal/clinical-neurophysiology
   color: "#2c5e8a"
 
@@ -26,7 +26,7 @@
   url: https://www.nature.com/srep/
   color: "#3d6b59"
 
-"Neuropsychopharmacol":
+"NPP":
   url: https://www.nature.com/npp/
   color: "#5b4b8a"
 
@@ -62,7 +62,7 @@
   url: https://osf.io/preprints/metaarxiv
   color: "#52796f"
 
-"Neuropsychobiology":
+"Neuropsy. Biol.":
   url: https://karger.com/nps
   color: "#5c677d"
 

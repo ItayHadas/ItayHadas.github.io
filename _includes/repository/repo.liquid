@@ -1,47 +1,44 @@
-{% assign repo_url = include.repository | split: '/' %}
-{% if site.data.repositories.github_users contains repo_url.first %}
-  {% assign show_owner = false %}
-{% else %}
-  {% assign show_owner = true %}
-{% endif %}
-
-{% assign lang = site.lang | split: '-' | first %}
-
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
-
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
-
-    {% comment %} Add a new language using when... if needed {% endcomment %}
-    {% comment %} If you still encounter language-display issues, check the available locale codes in github-readme-stats (different from ISO-639 standard used in your website) {% endcomment %}
-    {% comment %} https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#available-locales {% endcomment %}
+{% assign item = include.repository %}
+{% assign lang_color = '#6c757d' %}
+{% case item.language %}
+  {% when 'Python' %}
+    {% assign lang_color = '#3572A5' %}
+  {% when 'MATLAB' %}
+    {% assign lang_color = '#e16737' %}
+  {% when 'Jupyter Notebook' %}
+    {% assign lang_color = '#DA5B0B' %}
+  {% when 'C++' %}
+    {% assign lang_color = '#f34b7d' %}
+  {% when 'HTML' %}
+    {% assign lang_color = '#e34c26' %}
 {% endcase %}
 
-{% if site.data.repositories.repo_description_lines_max %}
-  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
-{% else %}
-  {% assign max_lines = 2 %}
-{% endif %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="only-light w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
+<div class="col mb-3">
+  <a class="repo-card-link" href="https://github.com/{{ item.repo }}" target="_blank" rel="noopener noreferrer">
+    <div class="card h-100 hoverable repo-card">
+      <div class="card-body d-flex flex-column">
+        <div class="repo-card-title mb-2">
+          <i class="fa-brands fa-github mr-1" aria-hidden="true"></i>
+          <span>{{ item.repo }}</span>
+        </div>
+        {% if item.description %}
+          <p class="card-text repo-card-desc mb-3">{{ item.description }}</p>
+        {% endif %}
+        <div class="repo-card-meta mt-auto d-flex align-items-center">
+          {% if item.language and item.language != '' %}
+            <span class="mr-3">
+              <span class="repo-lang-dot" style="background-color: {{ lang_color }}"></span>
+              {{ item.language }}
+            </span>
+          {% endif %}
+          {% if item.stars > 0 %}
+            <span class="mr-3"> <i class="fa-regular fa-star" aria-hidden="true"></i> {{ item.stars }} </span>
+          {% endif %}
+          {% if item.forks > 0 %}
+            <span> <i class="fa-solid fa-code-fork" aria-hidden="true"></i> {{ item.forks }} </span>
+          {% endif %}
+        </div>
+      </div>
+    </div>
   </a>
 </div>

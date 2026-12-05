@@ -1,21 +1,78 @@
-# github_users:
-#   - ItayHadas
+authored_repos:
+  - repo: ItayHadas/DLPFC_SCD_SCS_analysis
+    description: Computing significant current density (SCD) and significant current scattering (SCS) as robust TMS-EEG activation metrics.
+    language: MATLAB
+    stars: 1
+    forks: 1
+  - repo: UCSD-IPP/Bipolar_milken_analysis
+    description: Clinical figures, tables, and linear mixed-effects statistics for the bipolar depression aiTBS randomized clinical trial (JAMA Network Open, 2025).
+    language: Jupyter Notebook
+    stars: 0
+    forks: 0
+  - repo: UCSD-IPP/ECT-MST
+    description: Aperiodic EEG markers for magnetic seizure therapy (MST) and electroconvulsive therapy (ECT) depression trials (Translational Psychiatry, 2023).
+    language: Jupyter Notebook
+    stars: 1
+    forks: 1
+  - repo: Wellcome-Leap-MCPsych/WL_RestEEG
+    description: Resting-state EEG preprocessing and feature extraction pipeline for the Wellcome Leap Multi-Channel Psych initiative.
+    language: MATLAB
+    stars: 0
+    forks: 2
+  - repo: ItayHadas/dpsleep
+    description: Deep Phenotyping of Sleep — open-source pipeline to analyze raw actigraphy data and extract sleep parameters.
+    language: MATLAB
+    stars: 0
+    forks: 0
+  - repo: UCSD-IPP/TAP
+    description: Targeting and Analysis Pipeline for individualized fMRI-guided TMS coil placement and E-field optimization.
+    language: MATLAB
+    stars: 0
+    forks: 0
 
-repo_description_lines_max: 2
-
-github_repos:
-  - ItayHadas/DLPFC_SCD_SCS_analysis
-  - UCSD-IPP/Bipolar_milken_analysis
-  - UCSD-IPP/ECT-MST
-  - Wellcome-Leap-MCPsych/WL_RestEEG
-  - ItayHadas/dpsleep
-  - UCSD-IPP/TAP
-  - fooof-tools/fooof
-  - chriscline/AARATEPPipeline
-  - aestrivex/bctpy
-  - ComaRecoveryLab/STREAM-4D
-  - hcmlab/discover
-  - google-ai-edge/mediapipe
-  - torcheeg/torcheeg
-  - mne-tools/mne-python
-  - alshedivat/al-folio
+ecosystem_repos:
+  - repo: mne-tools/mne-python
+    description: "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) analysis in Python."
+    language: Python
+    stars: 3626
+    forks: 1663
+  - repo: fooof-tools/fooof
+    description: Parameterizing neural power spectra into periodic and aperiodic components.
+    language: Python
+    stars: 456
+    forks: 120
+  - repo: chriscline/AARATEPPipeline
+    description: Advanced artifact removal for automated TMS-EEG processing.
+    language: MATLAB
+    stars: 12
+    forks: 5
+  - repo: aestrivex/bctpy
+    description: Brain Connectivity Toolbox for Python — complex network analysis of brain graphs.
+    language: Python
+    stars: 352
+    forks: 153
+  - repo: ComaRecoveryLab/STREAM-4D
+    description: Surface to Tractography time-Resolved EEG Activation Mapping in 4 Dimensions.
+    language: Python
+    stars: 32
+    forks: 3
+  - repo: torcheeg/torcheeg
+    description: PyTorch-based deep learning library for EEG signal analysis.
+    language: Python
+    stars: 587
+    forks: 75
+  - repo: hcmlab/discover
+    description: Open-source framework for computational behavioral analysis (audio, video, facial action units).
+    language: Python
+    stars: 10
+    forks: 1
+  - repo: google-ai-edge/mediapipe
+    description: Cross-platform ML solutions for live facial landmark and streaming media analysis.
+    language: C++
+    stars: 38030
+    forks: 6261
+  - repo: alshedivat/al-folio
+    description: Jekyll theme powering this website.
+    language: HTML
+    stars: 16409
+    forks: 12998
