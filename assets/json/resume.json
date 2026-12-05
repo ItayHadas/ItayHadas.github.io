@@ -115,8 +115,7 @@
       "url": "https://www.bgu.ac.il/en/",
       "area": "Computational Psychiatry (Faculty of Natural Sciences)",
       "studyType": "PhD",
-      "startDate": "2011-11",
-      "endDate": "2017-03"
+      "courses": ["Thesis: Manipulation of Attention and its Neurobiological Consequences (2017). Advisor: Prof. Abraham Zangen."]
     },
     {
       "institution": "Ben-Gurion University of the Negev",
@@ -124,17 +123,16 @@
       "url": "https://www.bgu.ac.il/en/",
       "area": "Translational Psychopharmacology (Faculty of Health Sciences)",
       "studyType": "MSc",
-      "startDate": "2007-09",
-      "endDate": "2010-09"
+      "courses": [
+        "Thesis: Lithium–inositol interaction in behavioral models of depression and mania (2010). Advisors: Prof. Y. Bersudsky, Prof. R.H. Belmaker."
+      ]
     },
     {
       "institution": "Ben-Gurion University of the Negev",
       "location": "Beer Sheva, Israel",
       "url": "https://www.bgu.ac.il/en/",
       "area": "Life Sciences (Faculty of Natural Sciences)",
-      "studyType": "BSc",
-      "startDate": "2003-09",
-      "endDate": "2006-09"
+      "studyType": "BSc"
     }
   ],
   "awards": [
