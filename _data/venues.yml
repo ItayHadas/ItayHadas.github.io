@@ -58,6 +58,10 @@
   url: https://www.neuromodec.org/journal
   color: "#4d5d6d"
 
+"MetaArXiv":
+  url: https://osf.io/preprints/metaarxiv
+  color: "#52796f"
+
 "Neuropsychobiology":
   url: https://karger.com/nps
   color: "#5c677d"

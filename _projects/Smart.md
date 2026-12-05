@@ -13,7 +13,6 @@ toc: true
 
 As a researcher intrigued by attentional disorders in modern contexts, I've unified studies on ADHD pathophysiology with explorations of digital media's role in fostering similar traits. Starting with core ADHD neural markers, I extended to causal effects of smartphones and a rat model of overstimulation.
 
-
 ### Core ADHD Pathophysiology: TMS-EEG and Neurocognition in Participants vs. Controls
 
 My foundational work examined right prefrontal cortex (rPFC) activity in ADHD. In this study, we compared 57 adults with ADHD to 54 matched controls using TMS-EEG over the rPFC and during a Stop Signal task {% cite hadas_right_2021 %}.
@@ -30,7 +29,6 @@ In the task, they had longer Stop Signal Reaction Times (SSRT) and higher errors
 A linear discriminant model using these rPFC markers yielded 72% diagnostic accuracy (sensitivity 88%, specificity 54%). This established rPFC hypoactivity as a biomarker for ADHD severity and impulsivity, conceptually linking to how digital stimuli might exacerbate such deficits.
 
 {% include figure.liquid path="assets/img/ROC curve ADHD CONT.png" class="img-fluid rounded" width="25%" caption="ROC for a Linear discriminant model using these rPFC markers yielded 72% diagnostic accuracy (sensitivity 88%, specificity 54%)." %}
-
 
 ### Digital Causality: Smartphone Exposure in Humans
 
