@@ -839,17 +839,39 @@ footer.sticky-bottom {
       }
 
       .badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
         padding-bottom: 0.5rem;
-        span {
-          display: inline-block;
+
+        > span,
+        > a {
+          display: inline-flex;
+          align-items: center;
           color: $black-color;
-          height: 100%;
-          padding-right: 0.5rem;
-          vertical-align: middle;
+          line-height: 1;
+          margin: 0;
+          padding: 0;
 
           &:hover {
             text-decoration: underline;
           }
+        }
+
+        > span:empty {
+          display: none;
+        }
+
+        .altmetric-embed a {
+          display: inline-flex;
+          align-items: center;
+          line-height: 1;
+        }
+
+        img {
+          display: block;
+          vertical-align: middle;
         }
       }
 
