@@ -7,7 +7,7 @@ body {
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
   // soft glow at the top centre
-  background-image: radial-gradient(40vw 40vh at 50% 0%, var(--global-glow), transparent 70%);
+  background-image: radial-gradient(var(--global-glow-size) at 50% 0%, var(--global-glow), transparent 70%);
   background-attachment: fixed;
   background-repeat: no-repeat;
 

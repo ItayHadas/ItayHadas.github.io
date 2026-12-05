@@ -6,14 +6,16 @@
 
 :root {
   color-scheme: light;
-  // "Magnetic field lines" palette: cool paper, indigo accent, blue / coral flux lines
-  --global-bg-color: #f6f7fb;
-  --global-field-1: rgba(58, 71, 201, 0.16);
-  --global-field-2: rgba(214, 72, 92, 0.16);
-  --global-glow: #e3e6fb;
+  // "Magnetic field lines" palette, light: bright yellow glow fading into pale cream,
+  // indigo accent, amber / coral flux lines
+  --global-bg-color: #fff8d6;
+  --global-field-1: rgba(230, 140, 0, 0.24);
+  --global-field-2: rgba(214, 72, 92, 0.2);
+  --global-glow: #ffcf0d;
+  --global-glow-size: 80vw 65vh;
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #16182a;
-  --global-text-color-light: #62647a;
+  --global-text-color-light: #55576b;
   --global-theme-color: #3a47c9;
   --global-hover-color: #2a35a0;
   --global-hover-text-color: #{$white-color};
@@ -22,7 +24,7 @@
   --global-footer-link-color: #{$white-color};
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(22, 24, 42, 0.12);
-  --global-card-bg-color: #ffffff;
+  --global-card-bg-color: #fffdf2;
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($black-color, "red", $space: rgb)},
@@ -86,6 +88,7 @@ html[data-theme="dark"] {
   --global-field-1: rgba(154, 166, 255, 0.2);
   --global-field-2: rgba(255, 122, 140, 0.18);
   --global-glow: #1a1d4a;
+  --global-glow-size: 40vw 40vh;
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #dadcf0;
   --global-text-color-light: #8d90ad;
