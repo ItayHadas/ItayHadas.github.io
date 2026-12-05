@@ -13,7 +13,8 @@ profile:
     <p>Editorial Board, <em>Clinical Neurophysiology</em></p>
     <p>Social Media Editor, <em>Brain Stimulation</em></p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # list of papers marked as "selected={true}" (removed from the home page)
+publications_button: true # button linking to the publications page
 social: true # includes social icons at the bottom of the page
 
 announcements:

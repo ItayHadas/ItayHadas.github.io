@@ -64,6 +64,11 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Button to the publications page -->
+    {% if page.publications_button %}
+      <a class="publications-button" href="{{ '/publications/' | relative_url }}">publications</a>
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">
