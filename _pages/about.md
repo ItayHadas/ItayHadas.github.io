@@ -10,7 +10,6 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Lead Scientist, Magnetic Tides</p>
-    <p>Editorial Board, <em>Clinical Neurophysiology</em></p>
     <p>Social Media Editor, <em>Brain Stimulation</em></p>
 
 selected_papers: false # list of papers marked as "selected={true}" (removed from the home page)
