@@ -693,6 +693,12 @@ footer.sticky-bottom {
     img {
       width: 100%;
     }
+
+    img.project-logo-card {
+      padding: 1.5rem;
+      max-height: 220px;
+      object-fit: contain;
+    }
   }
 
   .col {

@@ -131,6 +131,10 @@ html[data-theme="dark"] {
   .only-dark {
     display: block;
   }
+
+  .theme-invert-dark {
+    filter: grayscale(1) invert(1) brightness(1.15);
+  }
 }
 
 html[data-theme-setting="dark"] {

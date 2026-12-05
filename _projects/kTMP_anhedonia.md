@@ -2,10 +2,16 @@
 layout: page
 title: kTMP for Anhedonia in Depression
 description: Non-invasive Kilohertz Transcranial Magnetic Perturbation (kTMP) targeting reward circuitry in major depressive disorder (NCT07032428)
+img: assets/img/LOGO-MARCH2026-VERTICAL.png
+img_class: theme-invert-dark project-logo-card
 importance: 1
 category: Research
 toc: true
 ---
+
+<div class="text-center my-4">
+  {% include figure.liquid path="assets/img/LOGO-MARCH2026-VERTICAL.png" alt="Magnetic Tides logo" class="img-fluid theme-invert-dark" max-width="220px" %}
+</div>
 
 ## Kilohertz Transcranial Magnetic Perturbation (kTMP) for Anhedonia
 
