@@ -1,11 +1,10 @@
 ---
 layout: page
 title: Facial Expression and EEG markers for suicidality
-description: Facial Action Units and EEG response to suicidality realted words in behavioral task 
+description: Facial Action Units and EEG response to suicidality-related words in a behavioral task
 img: assets/img/FAU suicidality.png
 importance: 3
 category: Research
-related_publications: 
 toc: true
 ---
 
@@ -22,5 +21,5 @@ toc: true
 
 {% include figure.liquid path="assets/img/deliberate freud DEATH ERP and GMFP.png" class="img-fluid rounded" width="85%" caption="Event related potential time-locked to words associated with 'Death'. Global Mean Field Potential in Grey" %}
 
-{% include figure.liquid path="assets/img/deliberate freud DEATH topoplot.png" class="img-fluid rounded" width="85%" caption="topographic maps of 128 channel EEG cap reccording time-locked to words associated with 'Death'." %}
+{% include figure.liquid path="assets/img/deliberate freud DEATH topoplot.png" class="img-fluid rounded" width="85%" caption="Topographic maps of 128-channel EEG cap recording time-locked to words associated with 'Death'." %}
 

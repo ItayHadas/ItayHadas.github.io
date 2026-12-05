@@ -2,19 +2,19 @@
 layout: about
 title: about
 permalink: /
-# subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Lead Scientist at <a href="https://www.magnetictides.com/">Magnetic Tides</a> · Computational Neuroscientist &amp; Clinical Researcher
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-  #  <p>555 your office number</p>
-  #  <p>123 your address street</p>
-  #  <p>Your City, State 12345</p>
+    <p>Lead Scientist, Magnetic Tides</p>
+    <p>Editorial Board, <em>Clinical Neurophysiology</em></p>
+    <p>Social Media Editor, <em>Brain Stimulation</em></p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: false # includes social icons at the bottom of the page
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: false # includes a list of news items
@@ -25,9 +25,8 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
-
-  # write about unconstructed previosuly qualitative transformed to be quantitative behavioral measurments such as FAU, voice, NLP, locomation/wearable that are relevant for psychiatry and can be used as the next generation of diagnostic nad treatment selecetion markers in psychiatry.
 ---
 
-My work spans from discovery to intervention: I identify mechanistic and Machine-Learning signatures of mental health conditions through multi-modal neurophysiological, imaging, and behavioral analyses, then engineer targeted brain stimulation solutions that modulate specific neural circuits to enhance therapeutic efficacy.
+My work spans from discovery to intervention: I identify mechanistic and machine-learning signatures of neuropsychiatric conditions through multimodal neurophysiological, imaging, and behavioral analyses, then engineer targeted non-invasive brain stimulation solutions that modulate specific neural circuits to improve clinical outcomes.
 
+As Lead Scientist at [Magnetic Tides](https://www.magnetictides.com/), I head clinical trial development for anhedonia in major depressive disorder ([NCT07032428](https://clinicaltrials.gov/study/NCT07032428)) in collaboration with UC San Francisco, leveraging kilohertz Transcranial Magnetic Perturbation (kTMP) to non-invasively engage the brain's reward circuitry. Previously, I served as Research Scientist and Project Scientist at the UC San Diego Interventional Psychiatry Center and Postdoctoral Researcher at the Centre for Addiction and Mental Health (CAMH, Toronto), leading and co-investigating NIH, DoD, Wellcome Leap, Milken Institute/Baszucki, and BBRF/NARSAD trials in rTMS, accelerated iTBS, MST, and ECT. I also consult on multimodal clinical analytics and trial design ([H&amp;K Research Consulting](https://hkresearchconsulting.com/), Deliberate.ai, and Salma Health) and serve on the Editorial Board of [*Clinical Neurophysiology*](https://www.sciencedirect.com/journal/clinical-neurophysiology) and as Social Media Editor for [*Brain Stimulation*](https://www.brainstimjrnl.com/).

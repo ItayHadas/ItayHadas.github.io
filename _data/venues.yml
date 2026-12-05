@@ -1,9 +1,70 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"JAMA Netw Open":
+  url: https://jamanetwork.com/journals/jamanetworkopen
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Transl Psychiatry":
+  url: https://www.nature.com/tp/
+  color: "#0b6e4f"
 
-"Vision":
-  color: "#009f36"
+"Brain Stimul":
+  url: https://www.brainstimjrnl.com/
+  color: "#1b4965"
+
+"Clin Neurophysiol":
+  url: https://www.sciencedirect.com/journal/clinical-neurophysiology
+  color: "#2c5e8a"
+
+"JAD":
+  url: https://www.sciencedirect.com/journal/journal-of-affective-disorders
+  color: "#4a4e69"
+
+"TMS":
+  url: https://www.sciencedirect.com/journal/transcranial-magnetic-stimulation
+  color: "#1d6f8a"
+
+"Sci Rep":
+  url: https://www.nature.com/srep/
+  color: "#3d6b59"
+
+"Neuropsychopharmacol":
+  url: https://www.nature.com/npp/
+  color: "#5b4b8a"
+
+"Hum Brain Mapp":
+  url: https://onlinelibrary.wiley.com/journal/10970193
+  color: "#3a5a78"
+
+"PNPB":
+  url: https://www.sciencedirect.com/journal/progress-in-neuro-psychopharmacology-and-biological-psychiatry
+  color: "#4f6d7a"
+
+"Trials":
+  url: https://trialsjournal.biomedcentral.com/
+  color: "#2f6690"
+
+"PLOS ONE":
+  url: https://journals.plos.org/plosone/
+  color: "#5a6b7c"
+
+"JoVE":
+  url: https://www.jove.com/
+  color: "#2a6f97"
+
+"Biosensors":
+  url: https://www.mdpi.com/journal/biosensors
+  color: "#3b7a57"
+
+"Neuromodec":
+  url: https://www.neuromodec.org/journal
+  color: "#4d5d6d"
+
+"Neuropsychobiology":
+  url: https://karger.com/nps
+  color: "#5c677d"
+
+"Brain Res Bull":
+  url: https://www.sciencedirect.com/journal/brain-research-bulletin
+  color: "#5c677d"
+
+"PhD Thesis":
+  color: "#6c757d"

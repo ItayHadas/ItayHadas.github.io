@@ -1,21 +1,21 @@
 ---
 layout: page
-title: Oscilatory and Aperiodic Markers
-description: Oscilatory and Aperiodic Markers of Convulsive Therapies in Depression
+title: Oscillatory and Aperiodic Markers
+description: Oscillatory and Aperiodic Markers of Convulsive Therapies in Depression
 img: assets/img/specparams.png
 importance: 2
 category: Research
-related_publications: hill_modulation_2020, hill_resting-state_2020, hill_characterizing_2021, smith_magnetic_2023-1 
+related_publications: hill_modulation_2020, hill_resting-state_2020, hill_characterizing_2021, smith_magnetic_2023-1
 toc: true
 ---
 
-# Neurophysiological Biomarkers and Mechanisms of Convulsive Therapies in Treatment-Resistant Depression
+## Neurophysiological Biomarkers and Mechanisms of Convulsive Therapies in Treatment-Resistant Depression
 
 In my postdoctoral and research scientist roles at CAMH (Toronto) and UC San Diego Health, I investigated the neural mechanisms of electroconvulsive therapy (ECT) and magnetic seizure therapy (MST) in treatment-resistant major depressive disorder (TRD) using resting-state EEG (RS-EEG) and TMS-EEG. My contributions included conceptualizing, leading data analysis, biomarker development, and linking neural dynamics to clinical outcomes.
 
 {% include figure.liquid path="assets/img/smith_magnetic_2023-1_fig1.webp" class="img-fluid rounded" alt="Centered image" width="90%"  caption="This describes important details of both treatment types, electroconvulsive therapy (ECT), and magnetic seizure therapy (MST). Both treatments are typically only used on patients with treatment-resistant depression and involve inducing a seizure, either with an electrical current or a magnetic field. The main difference is that ECT has a more global spread to subcortical structures and hippocampus, whereas MST affects more local cortical structures. However, both treatment types significantly reduce depression ratings, with MST having a comparable therapeutic effect than ECT. We can see this clinical improvement in the datasets analyzed here, as measured by the HAMD-17 for ECT (pre median(IQR) = 23.0 (22, 24.5), post median(IQR) = 10 (8.5, 19), W(18) = 6, δCliff = 0.89, p = 5.3 ×10−5) and the HAMD-24 for MST (pre-MST = 26.5 (24, 29), post-MST = 20 (19, 26), W(13) = 7, δCliff = 0.55, p = 2.3 × 10−3)." %}
 
-### EEG oscilations during rest
+### EEG oscillations during rest
 
 Our work began by examining RS-EEG changes following ECT, a highly effective but cognitively burdensome intervention for TRD. In a cohort of 23 patients, we observed enhanced functional connectivity in lower frequency bands (delta and theta) within fronto-central subnetworks, alongside widespread reductions in beta-band connectivity post-treatment. Graph-theoretic analyses revealed increased network segregation (higher clustering coefficient) and reduced integration (longer characteristic path length) in delta/theta bands, with opposite shifts in beta, suggesting ECT promotes a more modular, less globally integrated network architecture that may underlie its antidepressant effects {% cite hill_modulation_2020 %}. These alterations align with clinical "slowing" observed in EEG, potentially reflecting enhanced inhibitory processes in prefrontal circuits implicated in TRD pathophysiology.
 
@@ -29,7 +29,7 @@ In parallel, we extended this to MST, a more focal convulsive therapy with fewer
 
 {% include figure.liquid path="assets/img/hill_resting-state_2020_fig2.jpg" class="img-fluid rounded" alt="Centered image" width="90%"  caption="a) Subnetworks identified using the Network Based Statistic (NBS) showing pre- to post-MST changes in functional connectivity derived from the theta and beta frequency bands. Following MST, a subnetwork of increased theta connectivity was observed, along with a subnetwork of decreased beta connectivity. Accompanying bar graphs depict the average connectivity strength across all edges comprising the significant subnetwork (error bars denote SEM). The total number of nodes and edges comprising each significant subnetwork is also presented. b) Results of the receiver operating characteristic (ROC) analysis for theta connectivity. The pre-to-post MST change in theta connectivity predicted responder status with 89% sensitivity and 67% specificity (asterisk)." %}
 
-### TMS-EEG oscilations
+### TMS-EEG oscillations
 
 To delve deeper into cortical reactivity, we employed TMS-EEG, applying single-pulse TMS over the dorsolateral prefrontal cortex (DLPFC) and primary motor cortex (M1) in 38 MDD patients before and after convulsive therapy (24 MST, 14 ECT). At baseline, MDD patients exhibited elevated oscillatory power in delta, theta, and alpha bands over DLPFC compared to healthy controls, indicating heightened low-frequency activity in depression-related circuits. Post-treatment, both ECT and MST attenuated delta/theta power over DLPFC, with ECT additionally reducing alpha power; MST showed no significant M1 changes, while ECT reduced delta/theta there. Notably, alpha power reductions correlated with improved depression severity scores, suggesting TMS-EEG as a sensitive probe for treatment-induced plasticity {% cite hill_characterizing_2021 %}.
 

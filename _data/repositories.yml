@@ -1,15 +1,14 @@
 # github_users:
-  # - UCSD-IPP
-  # - mne-tools
-  # - brainlife
-  # - Wellcome-Leap-MCPsych
+#   - ItayHadas
 
 repo_description_lines_max: 2
 
 github_repos:
   - ItayHadas/DLPFC_SCD_SCS_analysis
   - UCSD-IPP/Bipolar_milken_analysis
-  - UCSD-IPP/ECT-MST  
+  - UCSD-IPP/ECT-MST
+  - Wellcome-Leap-MCPsych/WL_RestEEG
+  - ItayHadas/dpsleep
   - UCSD-IPP/TAP
   - fooof-tools/fooof
   - chriscline/AARATEPPipeline

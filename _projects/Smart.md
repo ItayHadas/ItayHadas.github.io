@@ -9,12 +9,12 @@ related_publications: hadas_right_2021,hadar_answering_2017,hadas_exposure_2016,
 toc: true
 ---
 
-# Attention Deficit Neurobiology and Digital Media Influences
+## Attention Deficit Neurobiology and Digital Media Influences
 
 As a researcher intrigued by attentional disorders in modern contexts, I've unified studies on ADHD pathophysiology with explorations of digital media's role in fostering similar traits. Starting with core ADHD neural markers, I extended to causal effects of smartphones and a rat model of overstimulation.
 
 
-# Core ADHD Pathophysiology: TMS-EEG and Neurocognition in Participants vs. Controls
+### Core ADHD Pathophysiology: TMS-EEG and Neurocognition in Participants vs. Controls
 
 My foundational work examined right prefrontal cortex (rPFC) activity in ADHD. In this study, we compared 57 adults with ADHD to 54 matched controls using TMS-EEG over the rPFC and during a Stop Signal task {% cite hadas_right_2021 %}.
 ADHD participants showed reduced early TMS-evoked potentials (LMFP around P30, 25-45 ms post-TMS), correlating with symptom severity on the Conners' Adult ADHD Rating Scale (CAARS) (rho = -0.37, p < 0.001).
@@ -32,9 +32,9 @@ A linear discriminant model using these rPFC markers yielded 72% diagnostic accu
 {% include figure.liquid path="assets/img/ROC curve ADHD CONT.png" class="img-fluid rounded" width="25%" caption="ROC for a Linear discriminant model using these rPFC markers yielded 72% diagnostic accuracy (sensitivity 88%, specificity 54%)." %}
 
 
-# Digital Causality: Smartphone Exposure in Humans
+### Digital Causality: Smartphone Exposure in Humans
 
-{% include figure.liquid path="assets/img/smartphone experimental design timeline_1.png" class="img-fluid rounded" width="75%" caption="Designe and timeline of the human experiments assessing causal relation between smartphone use and brain physiology and neuro-behavioral cognitive control." %}
+{% include figure.liquid path="assets/img/smartphone experimental design timeline_1.png" class="img-fluid rounded" width="75%" caption="Design and timeline of the human experiments assessing the causal relation between smartphone use, brain physiology, and neuro-behavioral cognitive control." %}
 
 Inspired by ADHD patterns, we tested if heavy smartphone use induces similar traits, focusing on the right PFC—a key hub for impulse control, distinct from the left dorsolateral PFC (DLPFC) targeted in depression circuits. Comparing 16 heavy users to 35 non-users (basic phones), heavy users had elevated CAARS scores (inattention, impulsivity, hyperactivity) and Concern for Appropriateness Scale (CAS) values, plus steeper delay discounting and poorer numerical accuracy {% cite hadar_answering_2017 %}.
 
@@ -52,20 +52,20 @@ Causally, we exposed 20 non-users (expanded from 12) to smartphones for up to si
 
 {% include figure.liquid path="assets/img/CAARS stage 1 and 2 panel2.png" class="img-fluid rounded" width="85%" caption="pre- and post-exposure changes in CAARS scores" %}
 
-# Mechanistic Model: Sensory Overload in Rats
+### Mechanistic Model: Sensory Overload in Rats
 
 To probe biology, I developed a rat model: Juvenile rats received "developmental dynamic salient stimulation" (DDSS)—rapidly changing odors mimicking digital notifications—vs. static controls {% cite hadas_exposure_2016 %} {% cite hadas_attentional_impairments_2016 %}.
 DDSS rats acquired the 5-Choice Serial Reaction Time Task faster but showed distractibility (more omissions, variable RTs under noise).
 
 {% include figure.liquid path="assets/img/5-CSRT scheme.jpg" class="img-fluid rounded" width="55%" caption="5-Choice Serial Reaction Time Task (5-CSRT) scheme" %}
-{% include figure.liquid path="assets/img/5-CSRT performace.jpg" class="img-fluid rounded" width="45%" caption="5-CSRT performace between exposed and controls rats" %}
+{% include figure.liquid path="assets/img/5-CSRT performace.jpg" class="img-fluid rounded" width="45%" caption="5-CSRT performance between exposed and control rats" %}
 
 Dorsal striatal BDNF rose, correlating with errors, suggesting plasticity in reward salience.
 
-{% include figure.liquid path="assets/img/mouse brain slices.png" class="img-fluid rounded" width="85%" caption="Brain regions associated with circuits that drives attention related performace" %}
+{% include figure.liquid path="assets/img/mouse brain slices.png" class="img-fluid rounded" width="85%" caption="Brain regions associated with circuits that drive attention-related performance" %}
 
 {% include figure.liquid path="assets/img/mouse brain circuit.png" class="img-fluid rounded" width="45%" caption="Brain-derived neurotrophic factor (BDNF) levels in the dorsal striatum and correlations with behavioral errors (omissions and reaction time variability) in DDSS versus control rats" %}
 
-# Implications
+### Implications
 
 This project ties rPFC hypoactivity in ADHD to digital-induced attentional erosion via striatal adaptations. It challenges heritability, highlighting environmental roles, and supports tech moderation.

@@ -31,8 +31,8 @@ orcid_id: 0000-0001-7518-1182 # your ORCID ID
 # quora_username: # your Quora username
 # research_gate_profile: Itay-Hadas # your profile on ResearchGate
 # rss_icon: true # comment this line to hide the RSS icon
-scholar_userid: oibb6ccAAAAJ&hl # your Google Scholar ID
-# scopus_id: # your profile on Scopus
+scholar_userid: oibb6ccAAAAJ # your Google Scholar ID
+scopus_id: 57126119600 # your profile on Scopus
 # semanticscholar_id: # your Semantic Scholar ID
 # spotify_id: # your spotify id
 # stackoverflow_id: # your stackoverflow id
@@ -43,7 +43,7 @@ scholar_userid: oibb6ccAAAAJ&hl # your Google Scholar ID
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
-# work_url: # work page URL
+work_url: https://www.magnetictides.com # work page URL
 # x_username: # your X handle
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
