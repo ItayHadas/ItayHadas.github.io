@@ -695,8 +695,8 @@ footer.sticky-bottom {
     }
 
     img.project-logo-card {
-      padding: 1.5rem;
-      max-height: 220px;
+      aspect-ratio: 1 / 1;
+      padding: 0.75rem;
       object-fit: contain;
     }
   }

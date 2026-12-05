@@ -9,8 +9,13 @@ category: Research
 toc: true
 ---
 
-<div class="text-center my-4">
-  {% include figure.liquid path="assets/img/LOGO-MARCH2026-VERTICAL.png" alt="Magnetic Tides logo" class="img-fluid theme-invert-dark" max-width="220px" %}
+<div class="mb-4">
+  <div class="only-light">
+    {% include figure.liquid path="assets/img/LOGO-MARCH2026-HORIZONTAL.png" alt="Magnetic Tides logo" class="img-fluid" max-width="380px" %}
+  </div>
+  <div class="only-dark">
+    {% include figure.liquid path="assets/img/LOGO-MARCH2026-HORIZONTAL-NEGATIVE.png" alt="Magnetic Tides logo" class="img-fluid" max-width="380px" %}
+  </div>
 </div>
 
 ## Kilohertz Transcranial Magnetic Perturbation (kTMP) for Anhedonia
