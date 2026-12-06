@@ -847,7 +847,7 @@ footer.sticky-bottom {
       .badges {
         display: flex;
         flex-wrap: wrap;
-        align-items: center;
+        align-items: flex-start;
         gap: 0.5rem;
         padding-bottom: 0.5rem;
 
@@ -869,15 +869,52 @@ footer.sticky-bottom {
           display: none;
         }
 
-        .altmetric-embed a {
-          display: inline-flex;
-          align-items: center;
-          line-height: 1;
-        }
-
         img {
           display: block;
           vertical-align: middle;
+        }
+
+        // Sub-pixel alignment of the Altmetric and Dimensions badges (verified on drawn pixels):
+        // both are exactly 18px tall, block-level and top-aligned in the row, so they share one
+        // top and one bottom edge. The Dimensions SVG (viewBox 440x90) draws its badge rects 88
+        // units tall; at height 18 * 90 / 88 = 18.4091px the drawn badge is exactly 18px.
+        > .altmetric-embed,
+        > .__dimensions_badge_embed__ {
+          height: 18px;
+          align-items: flex-start !important;
+        }
+
+        .altmetric-embed a,
+        .altmetric-embed img {
+          display: block;
+          height: 18px;
+        }
+
+        .__dimensions_Link,
+        .__dimensions_Badge,
+        .__dimensions_Badge_Image {
+          display: block !important;
+          height: 18px !important;
+          line-height: 0 !important;
+        }
+
+        .__dimensions_Badge_Image svg {
+          display: block !important;
+          height: 18.4091px !important;
+          width: auto !important;
+        }
+
+        // Snap the SVG's edges to device pixels as the Altmetric bitmap's are; anti-aliased
+        // fractional edges otherwise bleed one device row lower at 1x.
+        .__dimensions_Badge_Image svg,
+        .__dimensions_Badge_Image svg * {
+          shape-rendering: crispEdges !important;
+        }
+
+        .__db_score {
+          height: 18px !important;
+          box-sizing: border-box !important;
+          line-height: 16px !important;
         }
       }
 
