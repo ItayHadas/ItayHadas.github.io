@@ -1,0 +1,46 @@
+---
+permalink: /llms.txt
+layout: none
+sitemap: false
+---
+# Itay Hadas, PhD
+
+> Lead Scientist at Magnetic Tides (San Francisco Bay Area, CA). Computational neuroscientist and clinical trial investigator bridging neurophysiological discovery (EEG, TMS-EEG, fMRI, DTI) and targeted non-invasive brain stimulation therapies (kTMP, rTMS, accelerated iTBS, Deep TMS, MST/ECT) for mood and neuropsychiatric disorders.
+
+## Canonical Identity & Profiles
+
+- Website: {{ site.url }}/
+- ORCID: https://orcid.org/0000-0001-7518-1182
+- Google Scholar: https://scholar.google.com/citations?user=oibb6ccAAAAJ
+- Scopus: https://www.scopus.com/authid/detail.uri?authorId=57126119600
+- GitHub: https://github.com/itayhadas
+- LinkedIn: https://www.linkedin.com/in/itayhadas/
+- Current Organization: Magnetic Tides (https://www.magnetictides.com/)
+- Email: itay.hadas@gmail.com
+
+## Key Pages
+
+- [About]({{ site.url }}/): Biography, current role, clinical trial highlights, and areas of expertise.
+- [Publications]({{ site.url }}/publications/): Full list of peer-reviewed journal articles, conference abstracts, and dissertation in reverse chronological order.
+- [Projects]({{ site.url }}/projects/): Detailed summaries of clinical trials, biomarker pipelines, and methodological research programs.
+- [Repositories]({{ site.url }}/repositories/): Open-source analysis pipelines, TMS-EEG tools, and clinical trial codebases.
+- [Curriculum Vitae]({{ site.url }}/cv/): Full academic, industry, clinical trial, grant, editorial, and teaching record ([PDF]({{ site.url }}/assets/pdf/Itay%20Hadas%20CV.pdf)).
+
+## Current & Selected Clinical Programs
+
+- **kTMP for Anhedonia in Major Depressive Disorder (NCT07032428)**: Lead Scientist at Magnetic Tides in collaboration with UC San Francisco, developing kilohertz Transcranial Magnetic Perturbation (kTMP) to non-invasively engage reward circuitry.
+- **Circuit-Targeted Accelerated iTBS for Bipolar Depression (NCT05393648)**: Principal Investigator on a Milken Institute / Baszucki Brain Research Fund randomized clinical trial published in *JAMA Network Open* (2025, DOI: 10.1001/jamanetworkopen.2024.59361).
+- **Multimodal Response Biomarkers for Accelerated iTBS**: Principal Investigator (BBRF / NARSAD Young Investigator Grant) integrating fMRI, DTI, and TMS-EEG.
+- **Co-Investigator Programs**: NIH R61/R33 (FREED), DoD/DARPA (post-mTBI depression), and Wellcome Leap (multimodal anhedonic depression diagnostics).
+
+## Research Projects
+{% assign sorted_projects = site.projects | sort: "importance" %}{% for project in sorted_projects %}
+- [{{ project.title }}]({{ project.url | prepend: site.baseurl | prepend: site.url }}): {{ project.description | strip }}{% endfor %}
+
+## Background & Affiliations
+
+- **Lead Scientist**, Magnetic Tides (2026–present)
+- **Scientific & Technological Consultant**, Deliberate.ai & Salma Health (2024–2025)
+- **Research Scientist & Project Scientist**, Interventional Psychiatry Center, UC San Diego Health (2020–2024)
+- **Postdoctoral Researcher**, Temerty Centre, Centre for Addiction and Mental Health (CAMH), Toronto (2017–2020)
+- **PhD in Computational Psychiatry** (2017), **MSc in Translational Psychopharmacology** (2010), **BSc in Life Sciences**, Ben-Gurion University of the Negev

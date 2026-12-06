@@ -37,6 +37,7 @@
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{{ '/llms.txt' | absolute_url }}">
 
 {% assign is_blog_post = false %}
 {% if page.url != '/blog/index.html' and page.url contains '/blog/' %}
@@ -247,6 +248,13 @@
           "image": "{{ site.url }}/assets/img/prof_pic.jpg",
           "honorificSuffix": "PhD",
           "jobTitle": "Lead Scientist",
+          {% if site.data.socials.orcid_id %}
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "ORCID",
+            "value": "https://orcid.org/{{ site.data.socials.orcid_id }}"
+          },
+          {% endif %}
           "worksFor": {
             "@type": "Organization",
             "name": "Magnetic Tides",
@@ -254,7 +262,8 @@
           },
           "alumniOf": {
             "@type": "CollegeOrUniversity",
-            "name": "Ben-Gurion University of the Negev"
+            "name": "Ben-Gurion University of the Negev",
+            "url": "https://www.bgu.ac.il/en/"
           },
           "address": {
             "@type": "PostalAddress",
@@ -281,19 +290,39 @@
           "url": "{{ site.url }}/",
           "name": {{ title | strip | jsonify }},
           "description": {{ site.description | strip | jsonify }},
+          "inLanguage": {{ site.lang | jsonify }},
           "author": { "@id": "{{ site.url }}/#person" },
           "publisher": { "@id": "{{ site.url }}/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "{{ site.url }}/#profilepage",
+          "url": "{{ site.url }}/",
+          "name": {{ title | strip | jsonify }},
+          "description": {{ site.description | strip | jsonify }},
+          "inLanguage": {{ site.lang | jsonify }},
+          "dateModified": "{{ site.time | date_to_xmlschema }}",
+          "mainEntity": { "@id": "{{ site.url }}/#person" },
+          "isPartOf": { "@id": "{{ site.url }}/#website" }
         }
       ]
     }
     {% else %}
     {
       "@context": "https://schema.org",
-      "@type": "{% if is_blog_post %}BlogPosting{% else %}WebPage{% endif %}",
-      "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
+      "@type": "{% if is_blog_post %}BlogPosting{% elsif page.url == '/publications/' or page.url == '/projects/' or page.url == '/repositories/' %}CollectionPage{% else %}WebPage{% endif %}",
+      "url": "{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}",
       "name": {% if page.title %}{{ page.title | strip | jsonify }}{% else %}{{ title | strip | jsonify }}{% endif %},
       "headline": {% if page.title %}{{ page.title | strip | jsonify }}{% else %}{{ title | strip | jsonify }}{% endif %},
       "description": {% if page.description %}{{ page.description | strip | jsonify }}{% elsif site.description %}{{ site.description | strip | jsonify }}{% else %}""{% endif %},
+      "inLanguage": {{ site.lang | jsonify }},
+      "dateModified": "{{ page.date | default: site.time | date_to_xmlschema }}",{% if page.collection == 'projects' %}
+      "about": {
+        "@type": "ResearchProject",
+        "name": {{ page.title | strip | jsonify }},
+        "description": {% if page.description %}{{ page.description | strip | jsonify }}{% else %}""{% endif %},
+        "member": { "@id": "{{ site.url }}/#person" }
+      },{% endif %}
       "author": {
         "@type": "Person",
         "@id": "{{ site.url }}/#person",

@@ -4,6 +4,7 @@ title: Visiting Card
 permalink: /card/
 description: Digital visiting card for Itay Hadas, PhD — Lead Scientist at Magnetic Tides.
 nav: false
+sitemap: false
 ---
 
 <div class="visiting-card-wrap">
