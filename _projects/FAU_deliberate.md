@@ -2,7 +2,8 @@
 layout: page
 title: Facial Expression and EEG markers for suicidality
 description: Facial Action Units and EEG response to suicidality-related words in a behavioral task
-img: assets/img/FAU suicidality.png
+img: assets/img/thumb-fau-light.png # card thumbnail, light theme: AU heatmap ('Death' words) + face schematic
+img_dark: assets/img/thumb-fau.png # card thumbnail, dark theme
 importance: 3
 category: Research
 toc: true
