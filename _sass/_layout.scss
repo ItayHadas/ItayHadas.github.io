@@ -21,19 +21,18 @@ body {
   }
 }
 
-// Magnetic field lines: flux arcs around two poles at the left and right edges,
-// masked out toward the centre so they never run behind the text.
+// Magnetic field lines: two dipoles at the left and right edges (r = L sin^2 theta, see
+// assets/img/field-lines.svg). The SVG is a mask, so the theme sets the colour; it fades out
+// toward the centre so the lines never run behind the text.
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background:
-    repeating-radial-gradient(ellipse 28vw 18vw at 8% 50%, transparent 0 26px, var(--global-field-1) 26px 27px),
-    repeating-radial-gradient(ellipse 28vw 18vw at 92% 50%, transparent 0 26px, var(--global-field-2) 26px 27px);
-  -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 32%, transparent 68%, #000 100%);
-  mask-image: linear-gradient(90deg, #000 0%, transparent 32%, transparent 68%, #000 100%);
+  background: linear-gradient(90deg, var(--global-field-1), var(--global-field-2));
+  -webkit-mask: url("../img/field-lines.svg") center / cover no-repeat;
+  mask: url("../img/field-lines.svg") center / cover no-repeat;
 }
 
 body.fixed-top-nav {

@@ -2,18 +2,41 @@
   <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
     <div class="card h-100 hoverable">
       {% if project.img %}
-        {% assign card_img_class = "card-img-top" %}
+        {% assign card_img_class = 'card-img-top' %}
         {% if project.img_class %}
-          {% assign card_img_class = card_img_class | append: " " | append: project.img_class %}
+          {% assign card_img_class = card_img_class | append: ' ' | append: project.img_class %}
         {% endif %}
-        {%
-          include figure.liquid
-          loading="eager"
-          path=project.img
-          sizes = "250px"
-          alt="project thumbnail"
-          class=card_img_class
-        %}
+        {% if project.img_dark %}
+          <div class="only-light">
+            {%
+              include figure.liquid
+              loading="eager"
+              path=project.img
+              sizes = "250px"
+              alt="project thumbnail"
+              class=card_img_class
+            %}
+          </div>
+          <div class="only-dark">
+            {%
+              include figure.liquid
+              loading="eager"
+              path=project.img_dark
+              sizes = "250px"
+              alt="project thumbnail"
+              class=card_img_class
+            %}
+          </div>
+        {% else %}
+          {%
+            include figure.liquid
+            loading="eager"
+            path=project.img
+            sizes = "250px"
+            alt="project thumbnail"
+            class=card_img_class
+          %}
+        {% endif %}
       {% endif %}
       <div class="card-body">
         <h2 class="card-title">{{ project.title }}</h2>

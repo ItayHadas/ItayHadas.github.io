@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Research programs spanning non-invasive brain stimulation clinical trials, TMS-EEG biomarkers, and computational psychiatry.
 nav: true
 nav_order: 3
-display_categories: [Research]
+# display_categories: [Research] # one category only, so the header was redundant
 horizontal: false
 ---
 

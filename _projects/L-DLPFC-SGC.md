@@ -2,8 +2,13 @@
 layout: page
 title: L-DLPFC - SGC Marker of Depression
 description: Left-Dorsolateral Prefrontal Cortex (DLPFC) - Subgenual anterior Cingulate Cortex (SGC) circuit as a treatment resistant depression response marker in transcranial magnetic stimulation treatment
-img: assets/img/DLPFC-SGC.png
+img: assets/img/thumb-fem-head-model-light.png # card thumbnail, light theme (full figure: FEM head model EEG source localization.png)
+img_dark: assets/img/thumb-fem-head-model.png # card thumbnail, dark theme
 importance: 1
+featured: true
+featured_order: 2
+featured_label: "Circuit biomarker"
+featured_summary: "A left DLPFC to subgenual cingulate circuit marker of treatment-resistant depression and of response to TMS."
 category: Research
 related_publications: hadas_association_2019, hadas_hyperactivation_2019, hadas_subgenual_2020, Sun_TMSEEG_FMRI_abs_2025, sun_dorsolateral_2026
 toc: true

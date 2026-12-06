@@ -1,0 +1,673 @@
+/*******************************************************************************
+ * Typography (site-wide) and the home page
+ ******************************************************************************/
+
+// Inter for text, Source Serif 4 for the name and page titles.
+$font-sans:
+  "Inter",
+  system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  Arial,
+  sans-serif;
+$font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+// One inner padding and one label/text size for every home-page card
+$card-pad: 1rem 1.1rem 1.1rem;
+$card-label-size: 0.72rem;
+$card-text-size: 0.9rem;
+
+body {
+  font-family: $font-sans;
+  font-weight: 400;
+  font-feature-settings:
+    "cv11" 1,
+    "ss01" 1; // Inter: single-storey a, open digits
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.post-title,
+.page-title {
+  font-family: $font-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+article {
+  font-size: 1.0625rem;
+  line-height: 1.68;
+}
+
+/* ---------------------------------------------------------------------------
+ * Home page
+ * ------------------------------------------------------------------------- */
+
+.nowrap {
+  white-space: nowrap;
+  color: inherit !important;
+}
+
+.home {
+  padding-top: 1.5rem;
+
+  .home-hero {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding-bottom: 2.5rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .home-hero-text {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .home-eyebrow {
+    margin: 0 0 0.6rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+
+    a {
+      color: inherit;
+      border-bottom: 1px solid currentColor;
+
+      &:hover {
+        text-decoration: none;
+        color: var(--global-hover-color);
+      }
+    }
+  }
+
+  .home-name {
+    margin: 0;
+    font-size: 3rem;
+    line-height: 1.05;
+    color: var(--global-text-color);
+  }
+
+  .home-name-suffix {
+    font-weight: 400;
+    color: var(--global-text-color-light);
+  }
+
+  .home-tagline {
+    margin: 1rem 0 0.75rem;
+    max-width: 38ch;
+    font-family: $font-serif;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    font-weight: 400;
+    color: var(--global-text-color);
+    text-wrap: balance; // even line lengths, no lone last word
+  }
+
+  .home-subtitle {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--global-text-color-light);
+  }
+
+  .home-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+
+  .home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--global-text-color);
+    background: var(--global-card-bg-color);
+    transition:
+      border-color 0.15s ease,
+      color 0.15s ease,
+      transform 0.15s ease;
+
+    i {
+      font-size: 0.85em;
+      color: var(--global-text-color-light);
+    }
+
+    &:hover {
+      text-decoration: none;
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+      transform: translateY(-1px);
+
+      i {
+        color: inherit;
+      }
+    }
+  }
+
+  .home-btn-primary {
+    border-color: var(--global-theme-color);
+    background: var(--global-theme-color);
+    color: var(--global-hover-text-color);
+
+    i {
+      color: inherit;
+    }
+
+    &:hover {
+      color: var(--global-hover-text-color);
+      background: var(--global-hover-color);
+      border-color: var(--global-hover-color);
+    }
+  }
+
+  .home-portrait {
+    flex: 0 0 240px;
+
+    figure {
+      margin: 0;
+    }
+
+    img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow:
+        0 1px 2px rgba(16, 18, 40, 0.08),
+        0 12px 32px -12px rgba(16, 18, 40, 0.35);
+    }
+  }
+
+  .home-section {
+    margin-top: 2.75rem;
+  }
+
+  .home-heading-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .home-heading {
+    margin: 0 0 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+  }
+
+  .home-more {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  // Track record
+  .home-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .home-highlight {
+    display: flex;
+    flex-direction: column;
+    padding: $card-pad;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    background: var(--global-card-bg-color);
+
+    p {
+      margin: 0;
+    }
+  }
+
+  .home-highlight-role {
+    font-size: $card-label-size;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+
+  .home-highlight-text {
+    margin-top: 0.4rem !important;
+    font-size: $card-text-size;
+    line-height: 1.5;
+  }
+
+  .home-highlight-link {
+    margin-top: auto;
+    padding-top: 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+
+  // Selected projects
+  .home-projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .home-project {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    background: var(--global-card-bg-color);
+    color: var(--global-text-color);
+    transition:
+      transform 0.18s ease,
+      box-shadow 0.18s ease,
+      border-color 0.18s ease;
+
+    &:hover {
+      text-decoration: none;
+      transform: translateY(-3px);
+      border-color: var(--global-theme-color);
+      box-shadow: 0 14px 30px -18px rgba(16, 18, 40, 0.45);
+    }
+  }
+
+  .home-project-media {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--global-thumb-bg-color);
+
+    > .only-light,
+    > .only-dark {
+      height: 100%;
+    }
+
+    figure,
+    picture {
+      margin: 0;
+      height: 100%;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &.is-logo {
+      background: var(--global-bg-color);
+
+      img {
+        object-fit: contain;
+        padding: 0.9rem;
+      }
+    }
+  }
+
+  .home-project-body {
+    padding: $card-pad;
+  }
+
+  .home-project-label {
+    margin: 0 0 0.4rem;
+    font-size: $card-label-size;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--global-theme-color);
+  }
+
+  .home-project-title {
+    margin: 0 0 0.4rem;
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .home-project-text {
+    margin: 0;
+    font-size: $card-text-size;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
+
+  // Expertise: same card as the track-record row
+  .home-expertise {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .home-expertise-group {
+    padding: $card-pad;
+    padding-bottom: 0.7rem; // the last list row already carries its own bottom padding
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    background: var(--global-card-bg-color);
+
+    h3 {
+      margin: 0 0 0.4rem;
+      font-size: $card-label-size;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--global-theme-color);
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      padding: 0.4rem 0 0.4rem 0.95rem;
+      font-size: $card-text-size;
+      line-height: 1.45;
+      border-bottom: 1px solid var(--global-divider-color);
+
+      &:last-child {
+        border-bottom: 0;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.95em;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--global-theme-color);
+      }
+    }
+  }
+}
+
+// Tablet and phone: every home grid stacks to one column
+@media (max-width: 767.98px) {
+  .home {
+    .home-highlights,
+    .home-projects,
+    .home-expertise {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+// Phone: portrait above the text, smaller
+@media (max-width: 575.98px) {
+  .home {
+    padding-top: 0.5rem;
+
+    .home-hero {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .home-portrait {
+      flex: none;
+      width: 58%;
+      max-width: 230px;
+    }
+
+    .home-name {
+      font-size: 2.3rem;
+    }
+
+    .home-tagline {
+      font-size: 1.2rem;
+    }
+  }
+}
+
+// Projects page cards: titles sized for Inter (the theme's 2rem was tuned for Roboto Light)
+.projects .card {
+  .card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .card-text {
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Site-wide rhythm: one heading scale, one muted description style,
+ * one card grammar, used on every page
+ * ------------------------------------------------------------------------- */
+
+// Navbar name matches the serif name on the home page
+.navbar-brand.title {
+  font-family: $font-serif;
+  font-size: 1.3rem;
+
+  span,
+  &.font-weight-lighter {
+    font-weight: 600 !important;
+  }
+}
+
+// Page header: serif title, muted one-line description
+.post-header {
+  margin-bottom: 2rem;
+
+  .post-title {
+    font-size: 2.5rem;
+    line-height: 1.15;
+    margin-bottom: 0.5rem;
+  }
+
+  .post-description {
+    max-width: 68ch;
+    margin-bottom: 0;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+  }
+}
+
+// Content headings: one sans scale on every content page (the home page has its own scale)
+.post:not(.home) article {
+  h2:not(.home-heading):not(.bibliography):not(.category):not(.card-title) {
+    margin: 2.25rem 0 0.75rem;
+    font-size: 1.45rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  h3:not(.home-project-title):not(.card-title) {
+    margin: 1.75rem 0 0.6rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  h4 {
+    margin: 1.5rem 0 0.5rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+
+  > h2:first-child,
+  > h3:first-child {
+    margin-top: 0;
+  }
+
+  figure figcaption,
+  .caption {
+    font-size: 0.875rem;
+    color: var(--global-text-color-light);
+  }
+}
+
+// Projects page: every thumbnail the same 16:10 frame, so titles line up across a row
+.projects .card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: none;
+  background: var(--global-card-bg-color);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--global-theme-color);
+    box-shadow: 0 14px 30px -18px rgba(16, 18, 40, 0.45);
+  }
+
+  figure {
+    margin: 0;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--global-thumb-bg-color);
+  }
+
+  picture {
+    display: block;
+    height: 100%;
+  }
+
+  img.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+  }
+
+  // background sits on the frame, not the image: the dark theme inverts the logo image itself
+  img.project-logo-card {
+    aspect-ratio: auto;
+    object-fit: contain;
+    padding: 0.9rem;
+    background: none;
+  }
+
+  figure:has(img.project-logo-card) {
+    background: var(--global-bg-color);
+  }
+
+  .card-body {
+    padding: 1rem 1.1rem 1.2rem;
+  }
+
+  .card-title {
+    margin-bottom: 0.45rem;
+  }
+}
+
+// CV: same text size as the rest of the site, uniform date badges, sans section titles
+.cv {
+  .card {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 12px;
+    box-shadow: none;
+    background: var(--global-card-bg-color);
+  }
+
+  .card-title {
+    font-size: 1.3rem;
+    font-weight: 600 !important;
+    margin-bottom: 0.75rem;
+  }
+
+  .date-column table.table-cv {
+    width: 100%;
+  }
+
+  .date-column .badge {
+    display: block;
+    width: 100%;
+    padding: 0.4em 0.35em;
+    font-size: 0.72rem;
+    letter-spacing: 0.02em;
+    white-space: normal;
+    border-radius: 6px;
+  }
+
+  h6.title {
+    font-size: 1rem;
+  }
+
+  ul.items li,
+  .card-text {
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .post-header .post-title {
+    font-size: 2rem;
+  }
+
+  .post:not(.home) article h2:not(.home-heading):not(.bibliography):not(.category):not(.card-title) {
+    font-size: 1.3rem;
+  }
+}
+
+// One card grammar site-wide (projects, repositories, CV): hairline border, 12px radius, no resting shadow
+.card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 12px;
+  box-shadow: none;
+  background-color: var(--global-card-bg-color);
+}
+
+.card.hoverable:hover,
+.repo-card:hover {
+  box-shadow: 0 14px 30px -18px rgba(16, 18, 40, 0.45);
+}
+
+// Publications: list text one step below body prose, so long citations stay compact
+.publications ol.bibliography li {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+// CV dates: quiet text instead of filled badges, left-aligned with the column
+.cv {
+  .date-column {
+    text-align: left !important;
+  }
+
+  .date-column .badge,
+  .date-column .badge[class*="color"] {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+    background-color: transparent !important;
+    padding: 0.15rem 0 0;
+    font-size: 0.82rem;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    text-align: left;
+    color: var(--global-theme-color) !important;
+    background: none !important;
+    box-shadow: none !important;
+    min-width: 0 !important;
+  }
+}

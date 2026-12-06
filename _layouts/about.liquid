@@ -1,44 +1,153 @@
 ---
 layout: default
 ---
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
+<div class="post home">
+  <!-- Hero: name, positioning statement, calls to action, portrait -->
+  <header class="home-hero">
+    <div class="home-hero-text">
+      {% if page.eyebrow %}
+        <p class="home-eyebrow">{{ page.eyebrow }}</p>
       {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+      <h1 class="post-title home-name">
+        {% if site.title == 'blank' %}
+          {{ site.first_name }}
+          {{ site.middle_name }}
+          {{ site.last_name -}}
+        {% else %}
+          {{- site.title -}}
+        {% endif %}
+        {%- if page.name_suffix -%}
+          <span class="home-name-suffix">, {{ page.name_suffix }}</span>
+        {%- endif %}
+      </h1>
+      {% if page.tagline %}
+        <p class="home-tagline">{{ page.tagline }}</p>
+      {% endif %}
+      <p class="desc home-subtitle">{{ page.subtitle }}</p>
+      {% if page.cta %}
+        <div class="home-cta">
+          {% for button in page.cta %}
+            {% assign href = button.url %}
+            {% unless href contains '://' or href contains 'mailto:' %}
+              {% assign href = button.url | relative_url %}
+            {% endunless %}
+            <a
+              class="home-btn{% if button.primary %} home-btn-primary{% endif %}"
+              href="{{ href }}"
+              {% if button.external %}
+                target="_blank" rel="noopener"
+              {% endif %}
+            >
+              {%- if button.icon %}<i class="{{ button.icon }}" aria-hidden="true"></i> {% endif -%}
+              {{ button.label }}
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+
+    {% if page.profile and page.profile.image %}
+      <div class="home-portrait">
+        {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+        {%
+          include figure.liquid loading="eager" path=profile_image_path class="img-fluid home-portrait-img" sizes="(min-width: 576px) 260px, 60vw"
+          alt=page.profile.alt cache_bust=true
+        %}
+      </div>
+    {% endif %}
   </header>
 
   <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
+    <!-- Track record -->
+    {% if page.highlights %}
+      <section class="home-section home-highlights" aria-label="Track record">
+        {% for item in page.highlights %}
+          <div class="home-highlight">
+            <p class="home-highlight-role">{{ item.role }}</p>
+            <p class="home-highlight-text">{{ item.text }}</p>
+            {% if item.url %}
+              <a class="home-highlight-link" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.link_text | default: 'View' }} &rarr;</a>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </section>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <!-- About -->
+    <section class="home-section">
+      <h2 class="home-heading">About</h2>
+      <div class="home-bio">{{ content }}</div>
+    </section>
+
+    <!-- Selected projects -->
+    {% if page.featured_projects %}
+      {% assign featured = site.projects | where: 'featured', true | sort: 'featured_order' %}
+      {% if featured.size > 0 %}
+        <section class="home-section">
+          <div class="home-heading-row">
+            <h2 class="home-heading">Selected projects</h2>
+            <a class="home-more" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
+          </div>
+          <div class="home-projects">
+            {% for project in featured %}
+              <a class="home-project" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
+                <div class="home-project-media{% if project.img_class contains 'project-logo-card' %} is-logo{% endif %}">
+                  {% assign card_img_class = 'home-project-img' %}
+                  {% if project.img_class %}
+                    {% assign card_img_class = card_img_class | append: ' ' | append: project.img_class %}
+                  {% endif %}
+                  {% if project.img_dark %}
+                    <div class="only-light">
+                      {%
+                        include figure.liquid loading="lazy" path=project.img sizes="(min-width: 768px) 260px, 90vw" alt=project.title
+                        class=card_img_class
+                      %}
+                    </div>
+                    <div class="only-dark">
+                      {%
+                        include figure.liquid loading="lazy" path=project.img_dark sizes="(min-width: 768px) 260px, 90vw" alt=project.title
+                        class=card_img_class
+                      %}
+                    </div>
+                  {% else %}
+                    {%
+                      include figure.liquid loading="lazy" path=project.img sizes="(min-width: 768px) 260px, 90vw" alt=project.title
+                      class=card_img_class
+                    %}
+                  {% endif %}
+                </div>
+                <div class="home-project-body">
+                  {% if project.featured_label %}
+                    <p class="home-project-label">{{ project.featured_label }}</p>
+                  {% endif %}
+                  <h3 class="home-project-title">{{ project.title }}</h3>
+                  <p class="home-project-text">{{ project.featured_summary | default: project.description }}</p>
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% endif %}
+
+    <!-- Expertise -->
+    {% if page.expertise %}
+      <section class="home-section">
+        <h2 class="home-heading">Expertise</h2>
+        <div class="home-expertise">
+          {% for group in page.expertise %}
+            <div class="home-expertise-group">
+              <h3>{{ group.title }}</h3>
+              <ul>
+                {% for skill in group.items %}
+                  <li>{{ skill }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
@@ -62,11 +171,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Button to the publications page -->
-    {% if page.publications_button %}
-      <a class="publications-button" href="{{ '/publications/' | relative_url }}">publications</a>
     {% endif %}
 
     <!-- Social -->

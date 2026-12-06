@@ -5,6 +5,10 @@ description: Non-invasive Kilohertz Transcranial Magnetic Perturbation (kTMP) ta
 img: assets/img/LOGO-MARCH2026-VERTICAL.png
 img_class: theme-invert-dark project-logo-card
 importance: 1
+featured: true
+featured_order: 1
+featured_label: "Current trial · UCSF"
+featured_summary: "Kilohertz transcranial magnetic perturbation (kTMP) engaging reward circuitry to treat anhedonia in major depression (NCT07032428)."
 category: Research
 toc: true
 ---

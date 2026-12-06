@@ -2,7 +2,8 @@
 layout: page
 title: Attention Deficit Neurophysiology and Smartphone Use
 description: Attention Deficit Neurobiology and Digital Media Influences
-img: assets/img/smartphone_proj.png
+img: assets/img/stop-signal-task-light.svg # card thumbnail, light theme (redrawn from stop-go.svg)
+img_dark: assets/img/stop-signal-task.svg # card thumbnail, dark theme
 importance: 3
 category: Research
 related_publications: hadas_right_2021,hadar_answering_2017,hadas_exposure_2016,hadas_attentional_impairments_2016

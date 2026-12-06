@@ -2,8 +2,13 @@
 layout: page
 title: Circuit-Targeted TMS for Bipolar
 description: Accelerated Intermittent Theta-Burst Stimulation (aiTBS) for Bipolar Depression - A Personalized Brain Circuit-Targeted Intervention
-img: assets/img/E-field.png
+img: assets/img/thumb-e-field-light.png # card thumbnail, light theme (cut from E-field.png)
+img_dark: assets/img/thumb-e-field.png # card thumbnail, dark theme
 importance: 2
+featured: true
+featured_order: 3
+featured_label: "Randomized trial"
+featured_summary: "Personalized, circuit-targeted accelerated iTBS for treatment-resistant bipolar depression."
 category: Research
 related_publications: appelbaum_accelerated_2025
 toc: true
