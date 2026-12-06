@@ -407,6 +407,13 @@ ul.task-list input[type="checkbox"] {
   background-color: inherit;
   color: var(--global-text-color);
 
+  .ti-icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+  }
+
   &:hover {
     color: var(--global-hover-color);
   }
@@ -1007,6 +1014,7 @@ html.transition *:after {
 // through the dark theme (and vice versa); text still fades.
 html.transition body,
 html.transition body::before,
+html.transition body::after,
 html.transition .navbar {
   transition: none !important;
 }

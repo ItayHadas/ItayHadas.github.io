@@ -6,10 +6,6 @@ body {
   padding-bottom: 70px;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
-  // soft glow at the top centre
-  background-image: radial-gradient(var(--global-glow-size) at 50% 0%, var(--global-glow), transparent 70%);
-  background-attachment: fixed;
-  background-repeat: no-repeat;
 
   h1,
   h2,
@@ -19,6 +15,17 @@ body {
   h6 {
     scroll-margin-top: 66px;
   }
+}
+
+// Soft glow at the top centre on its own fixed GPU layer (avoids body background-attachment: fixed repaints)
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(var(--global-glow-size) at 50% 0%, var(--global-glow), transparent 70%) no-repeat;
+  transform: translateZ(0);
 }
 
 // Magnetic field lines: flux arcs around two poles at the left and right edges,
@@ -34,6 +41,7 @@ body::before {
     repeating-radial-gradient(ellipse 28vw 18vw at 92% 50%, transparent 0 26px, var(--global-field-2) 26px 27px);
   -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 32%, transparent 68%, #000 100%);
   mask-image: linear-gradient(90deg, #000 0%, transparent 32%, transparent 68%, #000 100%);
+  transform: translateZ(0);
 }
 
 body.fixed-top-nav {

@@ -10,7 +10,7 @@
           <div class="only-light">
             {%
               include figure.liquid
-              loading="eager"
+              loading="lazy"
               path=project.img
               sizes = "250px"
               alt="project thumbnail"
@@ -20,7 +20,7 @@
           <div class="only-dark">
             {%
               include figure.liquid
-              loading="eager"
+              loading="lazy"
               path=project.img_dark
               sizes = "250px"
               alt="project thumbnail"
@@ -30,7 +30,7 @@
         {% else %}
           {%
             include figure.liquid
-            loading="eager"
+            loading="lazy"
             path=project.img
             sizes = "250px"
             alt="project thumbnail"

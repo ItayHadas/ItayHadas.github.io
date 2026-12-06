@@ -50,9 +50,13 @@
 <link
   rel="stylesheet"
   href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url | bust_file_cache }}"
-  media=""
+  media="print"
+  onload="this.media=document.documentElement.getAttribute('data-theme')==='dark'?'none':'all'"
   id="highlight_theme_light"
 >
+<noscript>
+  <link rel="stylesheet" href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url | bust_file_cache }}">
+</noscript>
 
 {% if page.toc and page.toc.sidebar %}
   <!-- Sidebar Table of Contents -->
@@ -86,16 +90,22 @@
 
 {% if site.enable_darkmode %}
   <!-- Dark Mode -->
-  <script src="{{ '/assets/js/theme.js' | relative_url | bust_file_cache }}"></script>
+  <script>
+    (function () {
+      var s = localStorage.getItem("theme");
+      if (s !== "dark" && s !== "light" && s !== "system") s = "system";
+      var t = s === "system" ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : s;
+      document.documentElement.setAttribute("data-theme-setting", s);
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
   <link
     rel="stylesheet"
     href="{{ '/assets/css/jekyll-pygments-themes-native.css' | relative_url | bust_file_cache }}"
     media="none"
     id="highlight_theme_dark"
   >
-  <script>
-    initTheme();
-  </script>
+  <script defer src="{{ '/assets/js/theme.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
 
 {% if page.map %}
