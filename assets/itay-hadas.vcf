@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Hadas;Itay;;;PhD
+FN:Itay Hadas, PhD
+ORG:Magnetic Tides
+TITLE:Lead Scientist
+EMAIL;TYPE=INTERNET,PREF:itay.hadas@gmail.com
+URL;TYPE=Homepage:https://itayhadas.github.io
+URL;TYPE=Work:https://www.magnetictides.com
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/itayhadas/
+URL;TYPE=Scholar:https://scholar.google.com/citations?user=oibb6ccAAAAJ
+URL;TYPE=ORCID:https://orcid.org/0000-0001-7518-1182
+ADR;TYPE=WORK:;;;San Francisco Bay Area;CA;;USA
+NOTE:Computational neuroscientist and clinical researcher developing non-invasive brain stimulation therapies (kTMP, rTMS/iTBS) and neurophysiological biomarkers for psychiatric disorders.
+END:VCARD
